@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Anggota Perpustakaan</title>
+    <title>Form Anggota Perpustakaan Rahma</title>
     <style>
         body { font-family: Arial, sans-serif; margin: 40px; }
         h1  { color: #1f3864; }
@@ -14,7 +14,10 @@
     </style>
 </head>
 <body>
-    <h1>Form Anggota Perpustakaan</h1>
+    <h1>Form Anggota Perpustakaan Rahma</h1>
+    <a href="tampil_anggota.php">
+        <button>Lihat Data Anggota</button>
+    </a>
 
      <form action="proses_anggota.php" method="post">
         <label for="no_anggota">Nomor Anggota</label>

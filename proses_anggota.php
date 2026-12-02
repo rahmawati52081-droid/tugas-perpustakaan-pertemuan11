@@ -1,4 +1,10 @@
 <?php
+/*
+Nama : Rahmawati
+Kelas : TI-2D
+NIM : 250102123
+*/
+
 require_once "koneksi.php";
 
 $no_anggota     = $_POST['no_anggota'] ?? '';

@@ -1,4 +1,11 @@
 <?php
+
+/*
+Nama : Rahmawati
+Kelas : TI-2D
+NIM : 250102123
+*/
+
 // test_koneksi.php - Menguji koneksi PHP ke database MySql
 require_once "koneksi.php";
 
