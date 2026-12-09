@@ -1,4 +1,9 @@
 <?php
+/*
+Nama : Rahmawati
+Kelas : TI-2D
+NIM : 250102123
+*/
 mysqli_report(MYSQLI_REPORT_OFF);
 
 // Parameter koneksi
@@ -13,8 +18,6 @@ $koneksi = mysqli_connect($host, $username, $password, $database);
 // Memeriksa koneksi
 if (!$koneksi) {
     die ("Koneksi gagal: " . htmlspecialchars(mysqli_connect_error()));
-} else { 
-    echo "Koneksi berhasil";
 }
 
 // Mengatur karakter agar huruf dan simbol tersimpan dengan benar

@@ -1,3 +1,11 @@
+<?php
+session_start();
+require_once("auth.php");
+
+$status = isset($_GE["status"]) ? $_GE["status"] :"";
+?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

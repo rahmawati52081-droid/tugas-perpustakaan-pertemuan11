@@ -4,8 +4,10 @@ Nama : Rahmawati
 Kelas : TI-2D
 NIM : 250102123
 */
+session_start();
 
 require_once "koneksi.php";
+require_once "";
 
 $no_anggota     = $_POST['no_anggota'] ?? '';
 $nama_lengkap   = $_POST['nama_lengkap'] ?? '';

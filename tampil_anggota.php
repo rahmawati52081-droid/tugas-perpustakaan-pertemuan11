@@ -4,8 +4,10 @@ Nama : Rahmawati
 Kelas : TI-2D
 NPM : 250102123
 */
+session_start();
 
 require_once("koneksi.php");
+require_once("auth.php");
 
 $sql = "SELECT * FROM anggota";
 $data = mysqli_query($koneksi, $sql);
@@ -20,10 +22,16 @@ $array = mysqli_fetch_all($data, MYSQLI_ASSOC);
     <title>Data Anggota Perpustakaan Rahma</title>
 </head>
 <body>
+    <h2>Selamat datang <?= $_SESSION['username']?></h2>
     <h2>Data Anggota Perpustakaan</h2>
     <a href="form_anggota.php">
         <button>Form Pendaftaran Anggota</button>
     </a>
+
+    <form action="logout.php" method="POST" style="display: inline";
+    onsubmit="return confirm('Yakin ingin lanjut?');">
+        <button type="submit">Logout</button>
+    </form>
     <table border="1" cellpadding="6" cellspacing="0">
         <thead>
             <tr>
